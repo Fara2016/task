@@ -1,6 +1,2 @@
-n = int(input())
-
-if n % 2 == 0:
-     print("Четное")
-else:
-    print("Нечетное")
+name = input()
+print(f"имя = {name}")
