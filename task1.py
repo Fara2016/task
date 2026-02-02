@@ -1,8 +1,8 @@
-python 
-word, n = input().split(", ")
-n = int(n)
-
-for _ in range(n):
-     print(word, end=" ")
-
-
+a = int(input())
+b = int(input())
+ 
+if a > b:
+    print(a)
+else:
+    print(b)
+    
